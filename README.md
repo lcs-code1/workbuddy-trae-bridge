@@ -1,6 +1,6 @@
 # WorkBuddy Trae Bridge
 
-把本机登录的 **WorkBuddy（腾讯 CodeBuddy）** 账号接入 **Trae**，直接使用 WorkBuddy 积分。
+把本机登录的 WorkBuddy账号接入Trae，直接使用 WorkBuddy 积分。
 
 原理：Trae 无法自定义 LLM 端点，但支持 MCP。本项目是一个本地 stdio MCP 服务器，
 复用 [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy)
