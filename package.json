@@ -1,0 +1,23 @@
+{
+  "name": "workbuddy-trae-bridge",
+  "displayName": "WorkBuddy Trae Bridge",
+  "description": "把本机登录的 WorkBuddy（腾讯 CodeBuddy）账号通过 MCP 工具接入 Trae：模型目录、对话与积分余额。核心协议模块取自 dsh-connect-workbuddy（MIT, Copyright (c) 2026 LaoDing）。",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "smoke": "node lib/smoke.js",
+    "start": "node lib/mcp-server.js",
+    "proxy": "node lib/proxy-server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "tsdown": "^0.22.2",
+    "typescript": "^5.9.3"
+  }
+}
